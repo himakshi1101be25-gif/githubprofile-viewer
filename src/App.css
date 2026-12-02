@@ -1,0 +1,123 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f9;
+}
+
+.container {
+  width: 90%;
+  max-width: 700px;
+  margin: 50px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.container > h1 {
+  text-align: center;
+  color: #222;
+  margin-bottom: 25px;
+}
+
+form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #6c63ff;
+}
+
+button {
+  padding: 12px 22px;
+  background: #6c63ff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+button:hover {
+  background: #5148d8;
+}
+
+.profile {
+  text-align: center;
+}
+
+.profile-data {
+  padding: 20px;
+  background: #f4f4f9;
+  border-radius: 10px;
+}
+
+.profile-data img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+.profile-data h2 {
+  margin: 8px 0;
+  color: #333;
+}
+
+a {
+  color: #5148d8;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.repo {
+  margin-top: 30px;
+}
+
+.repo h1 {
+  font-size: 23px;
+  margin-bottom: 15px;
+  color: #222;
+}
+
+.repo h2 {
+  font-size: 17px;
+  padding: 12px;
+  margin-bottom: 8px;
+  background: #f4f4f9;
+  border-radius: 6px;
+}
+
+@media (max-width: 500px) {
+  .container {
+    padding: 18px;
+  }
+
+  form {
+    flex-direction: column;
+  }
+
+  button {
+    width: 100%;
+  }
+}
